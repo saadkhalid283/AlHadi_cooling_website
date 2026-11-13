@@ -11,6 +11,10 @@ declare global {
 const CALL_CONVERSION_SEND_TO = "AW-18342747744/U4f0CMrfudccEOC8wKpE";
 const WHATSAPP_CONVERSION_SEND_TO = "AW-18342747744/cWgxCJiOutccEOC8wKpE";
 
+// Analytics-only measurement. send_to pins these events to GA4 so they never
+// reach the Google Ads account or influence bidding.
+const GA4_ID = "G-F76PVJ0X9W";
+
 function isWhatsAppHref(href: string) {
   const value = href.toLowerCase();
   return (
@@ -36,8 +40,10 @@ export function ConversionTracking() {
 
       if (href.startsWith("tel:")) {
         window.gtag?.("event", "conversion", { send_to: CALL_CONVERSION_SEND_TO });
+        window.gtag?.("event", "generate_lead", { send_to: GA4_ID, lead_source: "call" });
       } else if (isWhatsAppHref(href)) {
         window.gtag?.("event", "conversion", { send_to: WHATSAPP_CONVERSION_SEND_TO });
+        window.gtag?.("event", "generate_lead", { send_to: GA4_ID, lead_source: "whatsapp" });
       }
     };
 

@@ -128,6 +128,7 @@ export default function RootLayout({
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'AW-18342747744');
+            gtag('config', 'G-F76PVJ0X9W'); // Analytics only; separate from the Ads conversion tag above
           `}
         </Script>
       </head>
