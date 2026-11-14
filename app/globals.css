@@ -211,6 +211,34 @@
 .cta-ringer-wa::after { animation-delay: 0.6s; }
 .dot-blink { background-color: hsl(142 85% 50%); animation: dot-blink 1s ease-in-out infinite; }
 
+/* ── Appliance cards: illustration life + price seal ─────────────────── */
+@keyframes art-breeze { to { stroke-dashoffset: -28; } }
+@keyframes art-sparkle {
+  0%, 100% { opacity: 0.25; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+@keyframes art-spin { to { transform: rotate(360deg); } }
+@keyframes art-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+.art-air { stroke-dasharray: 6 8; animation: art-breeze 1.6s linear infinite; }
+.art-spark { transform-box: fill-box; transform-origin: center; animation: art-sparkle 2.4s ease-in-out infinite; }
+.art-spark-b { animation-delay: 0.8s; }
+.art-swirl { transform-box: fill-box; transform-origin: center; animation: art-spin 7s linear infinite; }
+a:hover .art-float, a:focus-visible .art-float { animation: art-float 1.6s ease-in-out infinite; }
+
+/* Seal sits tilted like a stamp; it stamps down once when the cards scroll into view. */
+.seal {
+  --seal-rot: -7deg;
+  transform: rotate(var(--seal-rot));
+  box-shadow: 0 0 0 3px #fff, 0 0 0 4.5px hsl(var(--brand)), 0 10px 20px -8px rgba(8, 87, 143, 0.5);
+}
+[dir="rtl"] .seal { --seal-rot: 7deg; }
+@keyframes seal-stamp {
+  0% { opacity: 0; transform: rotate(calc(var(--seal-rot) * 3.4)) scale(1.6); }
+  60% { opacity: 1; transform: rotate(calc(var(--seal-rot) * 0.6)) scale(0.96); }
+  100% { opacity: 1; transform: rotate(var(--seal-rot)) scale(1); }
+}
+.seen .seal { animation: seal-stamp 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.2) var(--seal-delay, 0s) both; }
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

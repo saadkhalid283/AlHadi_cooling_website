@@ -55,6 +55,11 @@ export const en = {
     appliances: {
       heading: "What needs fixing?",
       cta: "Get help now",
+      cur: "SAR",
+      visit: "Visit and full check",
+      seal: "Visit + check",
+      fee: "A fixed fee. We then tell you the repair price before we start.",
+      assure: "Repair price agreed before we start",
       items: [
         {
           label: "Air Conditioning",

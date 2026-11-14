@@ -39,6 +39,8 @@ export const site = {
     en: "24/7 emergency service available",
     ar: "خدمة طوارئ متوفرة على مدار الساعة",
   },
+  /** Fixed fee for the visit and full check, in Saudi riyals. Shown on the appliance cards. */
+  checkPrice: { ac: 50, fridge: 100, washer: 100 },
   stats: {
     yearsExperience: 16,
     jobsDone: 2000,
