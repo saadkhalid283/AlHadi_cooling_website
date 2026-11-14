@@ -43,7 +43,7 @@ export const en = {
     priceNote:
       "We agree the price with you before any work begins. No hidden charges and no surprises on the bill.",
     imageAlt:
-      "An AlHadi Cooling technician servicing a refrigerator in a Jeddah home, with a wall-mounted air conditioner and a washing machine in the same room",
+      "An AlHadi Cooling technician servicing a refrigerator in a Jeddah home, with a wall mounted air conditioner and a washing machine in the same room",
     imageCaption: "One technician, one visit: AC, refrigeration and laundry.",
     responseValue: "Under 60 min",
     responseLabel: "Typical emergency response time",
@@ -99,7 +99,7 @@ export const en = {
       },
       {
         name: "Washing Machines",
-        tagline: "Front and top-load machines, all major brands.",
+        tagline: "Front and top load machines, all major brands.",
       },
     ],
     items: [
@@ -117,7 +117,7 @@ export const en = {
       },
       {
         title: "AC Gas Refill",
-        desc: "Refrigerant top-up and leak fixing so your AC cools cold again, fast.",
+        desc: "Refrigerant top up and leak fixing so your AC cools cold again, fast.",
       },
       {
         title: "Duct Cleaning",
@@ -129,7 +129,7 @@ export const en = {
       },
       {
         title: "Washing Machine Repair",
-        desc: "Drainage, drum and electronics fixes for front and top-load machines.",
+        desc: "Drainage, drum and electronics fixes for front and top load machines.",
       },
       {
         title: "Freezer Repair",
@@ -176,7 +176,7 @@ export const en = {
       "Honest work, fast response, and a guarantee on every job. Here is what sets us apart.",
     items: [
       {
-        title: "Fast, same-day service",
+        title: "Fast, same day service",
         desc: "We answer 24/7 and aim to reach you the same day, often within the hour for emergencies.",
       },
       {
@@ -224,25 +224,25 @@ export const en = {
       {
         rating: 5,
         text: "My AC stopped cooling on the hottest day of the year. I called in the morning and a technician was here by noon, fixed fast, fair price, very professional.",
-        name: "Mohammed Al-Harbi",
+        name: "Mohammed Al Harbi",
         meta: "AC Repair · Al Safa",
       },
       {
         rating: 5,
         text: "They installed two split units in my apartment with clean work and no mess left behind. They explained everything and the price was exactly as quoted.",
-        name: "Sara Al-Ghamdi",
+        name: "Sara Al Ghamdi",
         meta: "AC Installation · Al Rawdah",
       },
       {
         rating: 5,
         text: "I called close to midnight when our AC failed with kids at home. They actually answered and came the same night. Real lifesavers.",
-        name: "Khalid Al-Zahrani",
+        name: "Khalid Al Zahrani",
         meta: "Emergency Service · Al Naeem",
       },
       {
         rating: 5,
         text: "My fridge stopped and I expected to buy a new one. Their technician found the fault and repaired it for a reasonable cost. Honest people.",
-        name: "Fatimah Al-Otaibi",
+        name: "Fatimah Al Otaibi",
         meta: "Refrigerator Repair · Al Hamra",
       },
       {
@@ -254,7 +254,7 @@ export const en = {
       {
         rating: 5,
         text: "Quick response, polite technician, and they fixed my washing machine in the same visit. I will definitely call them again.",
-        name: "Noura Al-Shehri",
+        name: "Noura Al Shehri",
         meta: "Washing Machine Repair · Al Safa",
       },
     ],
@@ -280,7 +280,7 @@ export const en = {
       },
       {
         q: "Do you work on all brands?",
-        a: "Yes. Our technicians are trained on all major AC and home-appliance brands for installation, repair and maintenance.",
+        a: "Yes. Our technicians are trained on all major AC and home appliance brands for installation, repair and maintenance.",
       },
       {
         q: "Is your work guaranteed?",
@@ -310,7 +310,7 @@ export const en = {
     subtitle:
       "Call, message, or visit us. We are ready to help across Jeddah, day or night.",
     emergencyTitle: "AC emergency?",
-    emergencySubtitle: "We provide 24/7 emergency call-out across Jeddah.",
+    emergencySubtitle: "We provide 24/7 emergency call out across Jeddah.",
     labels: {
       phone: "Call us",
       whatsapp: "Chat on WhatsApp",
@@ -325,7 +325,7 @@ export const en = {
     eyebrow: "How we work",
     title: "Every job, done properly",
     subtitle:
-      "A glimpse of the services we deliver across Jeddah, from quick fixes to full installations and tune-ups.",
+      "A glimpse of the services we deliver across Jeddah, from quick fixes to full installations and tune ups.",
     captions: [
       "AC Maintenance",
       "AC Gas Refill",

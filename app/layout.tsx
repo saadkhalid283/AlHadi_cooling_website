@@ -29,7 +29,7 @@ const cairo = Cairo({
 });
 
 const description =
-  "Certified technicians repairing air conditioners, refrigerators and washing machines across Jeddah. Price agreed before we start, written guarantee on every repair. 16+ years, 2,000+ jobs, 24/7 emergency call-out.";
+  "Certified technicians repairing air conditioners, refrigerators and washing machines across Jeddah. Price agreed before we start, written guarantee on every repair. 16+ years, 2,000+ jobs, 24/7 emergency call out.";
 
 export const metadata: Metadata = {
   title: `${site.name.en} | ${site.tagline.en}`,
