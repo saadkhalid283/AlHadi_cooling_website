@@ -323,7 +323,8 @@ export const en = {
       address: "Visit us",
       hours: "Working hours",
       directions: "Get directions",
-      mapTitle: "AlHadi Cooling location on the map, Al Safa District, Jeddah",
+      areaTitle: "We come to you",
+      areaText: "Our technicians visit homes and businesses across Jeddah. Call or send a WhatsApp message and tell us your district.",
     },
   },
   gallery: {

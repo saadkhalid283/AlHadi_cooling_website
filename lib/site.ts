@@ -45,9 +45,6 @@ export const site = {
     yearsExperience: 16,
     jobsDone: 2000,
   },
-  // Google Maps embed (provided by client - used as-is).
-  mapEmbedSrc:
-    "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3709.8996961987427!2d39.20042419433594!3d21.5898380279541!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c3d11eb9e6e9f5%3A0xe6be88548d400737!2sAl%20Saraya%20Refrigeration!5e0!3m2!1sen!2s!4v1782421548483!5m2!1sen!2s",
   mapDirectionsHref:
     "https://www.google.com/maps/dir/?api=1&destination=21.5898380279541,39.20042419433594",
 } as const;

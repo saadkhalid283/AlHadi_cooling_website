@@ -6,7 +6,7 @@ import {
   Mail,
   MapPin,
   Clock,
-  Navigation,
+  Truck,
   Siren,
   ArrowUpRight,
 } from "lucide-react";
@@ -102,30 +102,28 @@ export function Contact() {
             />
           </Reveal>
 
-          {/* Right: map */}
-          <Reveal delay={0.1} className="flex flex-col gap-3">
-            <div className="overflow-hidden rounded-lg border border-border shadow-card">
-              <div className="aspect-[4/3] w-full lg:aspect-auto lg:h-[460px]">
-                <iframe
-                  src={site.mapEmbedSrc}
-                  title={c.labels.mapTitle}
-                  loading="lazy"
-                  referrerPolicy="strict-origin-when-cross-origin"
-                  allowFullScreen
-                  className="h-full w-full border-0"
-                />
-              </div>
+          {/* Right: service area. We are a service area business, so no map pin. */}
+          <Reveal delay={0.1} className="flex">
+            <div className="flex w-full flex-col items-center justify-center gap-4 rounded-lg border border-sky-line bg-sky-soft p-8 text-center shadow-card">
+              <span className="grid h-14 w-14 place-items-center rounded-full bg-white text-brand">
+                <Truck className="h-7 w-7" aria-hidden />
+              </span>
+              <h3 className="font-display text-2xl font-extrabold tracking-[-0.02em] text-brand-ink rtl:font-arabic rtl:tracking-normal">
+                {c.labels.areaTitle}
+              </h3>
+              <p className="max-w-sm leading-relaxed text-brand-muted">
+                {c.labels.areaText}
+              </p>
+              <CtaButton
+                href={site.whatsappHref(waMsg)}
+                variant="whatsapp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <WhatsAppIcon className="h-5 w-5" aria-hidden />
+                {t.cta.whatsapp}
+              </CtaButton>
             </div>
-            <CtaButton
-              href={site.mapDirectionsHref}
-              variant="outline"
-              className="w-full"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Navigation className="h-4 w-4" aria-hidden />
-              {c.labels.directions}
-            </CtaButton>
           </Reveal>
         </div>
       </div>
